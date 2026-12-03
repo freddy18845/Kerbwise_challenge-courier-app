@@ -1,0 +1,1 @@
+enum LoadState { loading, ready, failed }
